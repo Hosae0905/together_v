@@ -10,13 +10,12 @@
     <p>
         공유하고 싶은 영상을 업로드하고 친구와 공유하여 같이 라이브로 즐길 수 있는 서비스입니다.
     </p>
-    <!--업로드할 영상을 선택하여 서버로 보내는 기능-->
-    <form action="post" enctype="multipart/form-data">
+    <form action="http://localhost:8080/togetherv/v1/upload" enctype="multipart/form-data" method="post">
         <div>
-            <label for="upload">업로드할 영상 파일을 선택해주세요.</label>
-            <!--다음에 테스트할 영상을 구해서 직접 테스트 진행해보기-->
-            <input id="upload" type="file" accept=".mp4">
+            <label for="upload_file">업로드할 영상 파일을 선택해주세요.</label>
+            <input id="upload_file" name="uploadFile" type="file" accept=".mp4">
         </div>
+        <input value="업로드" type="submit">
     </form>
     <div>
         <!--인코딩된 영상을 틀어주는 기능-->
